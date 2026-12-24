@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Night Shift — Chirag Rao KV</title>
+    <meta
+      name="description"
+      content="Night Shift is an autonomous multi-agent swarm orchestrator for software development and research."
+    />
+    <link rel="icon" type="image/png" href="../assets/moon.png" />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="shell">
+      <div class="window">
+        <header class="titlebar">
+          <span>~/chirag/projects/night_shift — bash</span
+          ><span class="dot" aria-hidden="true"></span>
+        </header>
+        <nav aria-label="Main navigation">
+          <a href="../index.html">Home</a>
+          <a href="../blog.html">Blog</a>
+          <a href="../projects.html">Projects</a>
+        </nav>
+        <main id="main">
+          <article class="article">
+            <header class="page-hero">
+              <p class="command">$ cat night_shift.md</p>
+              <h1>Night <span>Shift</span></h1>
+              <p class="subtitle">
+                // autonomous multi-agent orchestration for software and
+                research
+              </p>
+            </header>
+            <section class="section markdown-body">
+              <p align="center">
+                <img
+                  src="../assets/night_shift.png"
+                  alt="Night Shift logo"
+                  width="140"
+                />
+              </p>
+              <p>
+                <b>Night Shift</b> is an autonomous multi-agent swarm
+                orchestrator for software development and research. You give it
+                a trusted repository, an agenda, and a time budget; it plans the
+                work, spawns a swarm of agents, and keeps making progress after
+                you log off. Instead of a single assistant waiting for prompts,
+                Night Shift runs a full shift on its own, turning a coarse goal
+                into concrete tasks, parallel workers, and verifiable results.
+              </p>
+              <p>
+                An orchestrator reads the repository, decomposes the agenda into
+                a task board, and dynamically scales the swarm based on
+                resources, provider capacity, and prior outcomes. Each worker
+                runs in an isolated git worktree with a declared role, goal,
+                constraints, and budget; a reviewer checks the result against
+                the goal, and approved verification commands gate integration.
+                Research runs can write experiment specs and execute smoke tests
+                and seeded trials, while development runs produce commits or
+                reviewable patches. Every step is journaled, interrupted runs
+                are resumable, and the live dashboard shows the active shift,
+                dynamic agent windows, orchestrator planning, and a selectable
+                per-agent console feed.
+              </p>
+
+              <p>
+                A shift ends with a morning report (`morning.md`) covering what
+                was delivered, what failed, and what needs a human decision — so
+                you wake up to evidence rather than a black box. Commands must
+                be explicitly approved, work is isolated from the source
+                checkout, and claims are tied to verification rather than agent
+                confidence. Night Shift is built for developers and researchers
+                who want unattended progress on real work: *You log off. It logs
+                on.*
+              </p>
+
+              <p>
+                <a
+                  href="https://github.com/chiragraokv/NightShift"
+                  target="_blank"
+                  rel="noreferrer"
+                  >GitHub</a
+                >
+              </p>
+            </section>
+            <div class="links"><a href="../index.html">← Back home</a></div>
+            <div class="prompt" aria-hidden="true">
+              $ <span class="cursor"></span>
+            </div>
+          </article>
+        </main>
+      </div>
+      <footer class="footer">
+        <span>Chirag Rao KV</span><span>Always a work in progress.</span>
+      </footer>
+    </div>
+  </body>
+</html>
